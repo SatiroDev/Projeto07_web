@@ -23,6 +23,11 @@ Este projeto tem como objetivo desenvolver uma aplicação web simples utilizand
 
 ```bash
 Projeto07_web/
+  ├── pags_add/
+  |      ├── about_my.html
+  |      ├── contact.html
+  |      ├── main_page.html
+  |      └── my_projects.html
   ├── README.md
   └── index.html
 ```
